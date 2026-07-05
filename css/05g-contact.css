@@ -1,0 +1,54 @@
+/* ============================================================
+   05g — CONTACT SECTION & FOOTER
+   ============================================================ */
+
+.contact{
+  text-align:center;
+  padding-top: clamp(100px, 16vw, 200px);
+  padding-bottom: clamp(80px, 12vw, 140px);
+}
+.contact .eyebrow{ justify-content:center; }
+.contact .eyebrow::before{ display:none; }
+
+.contact h2{
+  font-family:var(--serif);
+  font-weight:400;
+  font-size: clamp(2.2rem, 6vw, 4.4rem);
+  line-height:1.1;
+  max-width:820px;
+  margin:0 auto 40px;
+}
+.contact h2 em{ font-style:italic; color:var(--gold); }
+
+.contact-email{
+  font-family:var(--mono);
+  font-size: clamp(1rem, 2vw, 1.3rem);
+  color:var(--teal);
+  border-bottom:1px solid rgba(79,209,197,0.35);
+  padding-bottom:4px;
+  transition: color .3s, border-color .3s;
+}
+.contact-email:hover{ color:var(--ink); border-color:var(--ink); }
+
+.contact-links{
+  margin-top:56px;
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+  font-family:var(--mono);
+  font-size:0.82rem;
+  color:var(--ink-dim);
+}
+.contact-links a:hover{ color:var(--gold); }
+
+.contact-cta{ margin-top:34px; }
+
+footer{
+  text-align:center;
+  padding: 30px 24px 50px;
+  font-family:var(--mono);
+  font-size:0.7rem;
+  letter-spacing:0.08em;
+  color:var(--ink-faint);
+}

@@ -1,0 +1,30 @@
+/* ============================================================
+   05b — ABOUT / SUMMARY SECTION
+   ============================================================ */
+
+.about-grid{
+  display:grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap:60px;
+  align-items:start;
+}
+
+.about-lead{
+  font-family:var(--serif);
+  font-size: clamp(1.4rem, 2.4vw, 2rem);
+  font-weight:400;
+  line-height:1.4;
+  color:var(--ink);
+}
+.about-lead em{ color:var(--teal); font-style:italic; }
+
+.about-body{
+  font-size:1rem;
+  color:var(--ink-dim);
+  font-weight:300;
+}
+.about-body p + p{ margin-top:18px; }
+
+@media (max-width: 760px){
+  .about-grid{ grid-template-columns: 1fr; }
+}

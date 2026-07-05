@@ -1,0 +1,17 @@
+/* ============================================================
+   05f — EDUCATION SECTION
+   ============================================================ */
+
+.edu-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  flex-wrap:wrap;
+  gap:12px;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  padding:36px 0;
+}
+.edu-title{ font-family:var(--serif); font-size:1.5rem; color:var(--ink); }
+.edu-sub{ font-family:var(--mono); font-size:0.82rem; color:var(--ink-dim); }
+.edu-date{ font-family:var(--mono); font-size:0.8rem; color:var(--gold); }
