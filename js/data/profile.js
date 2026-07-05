@@ -23,7 +23,7 @@ window.SITE_PROFILE = {
 
   // Replace with your live domain after deploying, e.g.:
   // "https://yohannestesfaye.dev" or "https://yohannes022.github.io/portfolio"
-  websiteUrl: "https://yohannes-tesfaye.example",
+  websiteUrl: "https://yohannes-tesfaye.netlify.app",
 
   cvFile: "files/Yohannes_Tesfaye_CV.pdf"
 };
